@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/*.db
+.env
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+
+# Python and test cache
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Environment secrets
+.env
+.env.*
+
+# SQLite database and WAL files
+data/*.db
+data/*.db-*
+
+# Local backup files
+*_backup.*
+SUBMISSION_backup.md
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
