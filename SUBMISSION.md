@@ -2,8 +2,8 @@
 
 **Candidate Name:** RAMADUGU VENKATA RAMA RITHWIK
 **Institution \& Roll Identifier:** Vellore Institute of Technology | 23BCE0271 \[S5J8A7M2]
-**GitHub Repository Link:** \[Repository URL]
-**Target Commit Hash:** \[Exact Commit SHA]
+**GitHub Repository Link:** \[[Repository URL](https://github.com/RVRRITHWIK28/voiceguard-ai)]
+**Target Commit Hash:** c21446d1b7201f53c2a9a471585dd507ed737c82
 
 ## 1\. Problem Definition
 
